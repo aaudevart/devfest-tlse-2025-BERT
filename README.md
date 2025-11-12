@@ -21,8 +21,10 @@ pip install /Users/alexia/Downloads/tensorflow_text-2.16.1-cp39-cp39-macosx_11_0
 ## Kaggle Challenge
 ![Kaggle Logo](images/Kaggle_logo.png)
 
-### Disaster tweets
+### Demo 1: Disaster tweets
+<img src="images/disaster-tweets.png" alt="Disaster Tweets" width="300"><br/>
 More information [here](https://www.kaggle.com/c/nlp-getting-started)
 
-### Contradictory DearWatson
+### Demo 2: Contradictory DearWatson
+<img src="images/contradictory.png" alt="Contradictory, My Dear Watson" width="300"><br/>
 More information [here](https://www.kaggle.com/c/contradictory-my-dear-watson)
