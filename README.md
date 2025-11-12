@@ -1,9 +1,10 @@
-# Devoxx - A la découverte des modèles BERT
+# DevFest Toulouse - A la découverte des modèles BERT
+## 13th november 2025
 ![BERT Model](images/BERT_image.png)
 
 ##  Installation on Mac M1
 ```
-conda create --name tf_metal_keras3 python=3.9
+conda create --name tf_metal_keras3 python=.9
 conda activate tf_metal_keras3
 pip install --upgrade ipywidgets 
 pip install pandas
